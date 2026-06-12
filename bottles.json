@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "weight": "25g",
+    "usableFor": "1-2 weeks",
+    "suitableFor": "Cold drinks only",
+    "price": 1.5,
+    "color": "Blue",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8"
+  },
+  {
+    "id": 2,
+    "brand": "Hydro Flask",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "weight": "350g",
+    "usableFor": "5-10 years",
+    "suitableFor": "Hot and cold drinks",
+    "price": 35,
+    "color": "Black",
+    "image": "https://images.unsplash.com/photo-1523362628745-0c100150b504"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene",
+    "capacity": "1000ml",
+    "material": "BPA-Free Plastic",
+    "weight": "180g",
+    "usableFor": "3-5 years",
+    "suitableFor": "Cold drinks only",
+    "price": 12,
+    "color": "Green",
+    "image": "https://images.unsplash.com/photo-1553531889-56cc480ac5cb"
+  },
+  {
+    "id": 4,
+    "brand": "CamelBak",
+    "capacity": "600ml",
+    "material": "Tritan Plastic",
+    "weight": "220g",
+    "usableFor": "2-4 years",
+    "suitableFor": "Cold drinks only",
+    "price": 18,
+    "color": "Red",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+  },
+  {
+    "id": 5,
+    "brand": "Contigo",
+    "capacity": "800ml",
+    "material": "Stainless Steel",
+    "weight": "320g",
+    "usableFor": "5-8 years",
+    "suitableFor": "Hot and cold drinks",
+    "price": 25,
+    "color": "Silver",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969"
+  }
+]
